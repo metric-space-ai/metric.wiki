@@ -1,6 +1,6 @@
 ## Overview
 We provide binaries for Linux, OS X, and Windows systems.
-To build these binaries we use separate repository [metric-wheel](https://github.com/jura-gresko/metric-wheel).
+To build these binaries we use separate repository [metric-wheel](https://github.com/jura-gresko/metric-wheels).
 
 We mainly use [Travis CI](https://travis-ci.com/) to build binaries for OS X and Linux. 
 
