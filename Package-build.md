@@ -2,7 +2,7 @@
 We provide binaries for Linux, OS X, and Windows systems.
 To build these binaries we use separate repository [metric-wheel](https://github.com/jura-gresko/metric-wheels).
 
-We mainly use [Travis CI](https://travis-ci.com/) to build binaries for OS X and Linux. 
+We use [Travis CI](https://travis-ci.com/) to build binaries for OS X and Linux. 
 
 For Windows, we use [Appveyor CI](https://www.appveyor.com/) because Travis CI still has don't have stable support of it and has many issues (like secure variables),
 
